@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CREATIVERSE</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ height:100vh;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ overflow:hidden;
+ background:radial-gradient(circle at center,#202c43,#080b13 65%);
+ color:white;
+ font-family:Arial,sans-serif;
+}
+.intro{text-align:center;animation:fade 1s ease both}
+.logo{
+ width:150px;height:150px;object-fit:contain;
+ animation:zoom 1.5s ease both;
+}
+h1{
+ letter-spacing:7px;
+ font-size:clamp(25px,7vw,48px);
+ margin-top:25px;
+ animation:fade 1.5s 1s both;
+}
+.line{
+ width:0;height:2px;margin:15px auto;
+ background:#b9d9ff;
+ animation:line 1s 1.8s forwards;
+}
+p{letter-spacing:4px;color:#9eb5d4;font-size:11px}
+@keyframes zoom{
+ from{transform:scale(.3);opacity:0}
+ to{transform:scale(1);opacity:1}
+}
+@keyframes fade{
+ from{opacity:0}
+ to{opacity:1}
+}
+@keyframes line{to{width:180px}}
+</style>
+</head>
+<body>
+<div class="intro">
+<img class="logo" src="logo.png" alt="CREATIVERSE Logo">
+<h1>CREATIVERSE</h1>
+<div class="line"></div>
+<p>CREATE • CONNECT • COMPETE</p>
+</div>
+<script>
+setTimeout(()=>{
+ window.location.href="https://sites.google.com/view/creativersemembers/home";
+},5000);
+</script>
+</body>
+</html>
